@@ -58,12 +58,12 @@ AI / ML / DL Concepts:
 AI - The project uses rule-based logic and keyword matching to recognize commands and generate responses.
 ML - The activity recommendation feature uses the current hour to select an activity category.
 DL - The perceptron demonstration illustrates:
-Inputs
-Weights
-Bias
-Weighted sum
-Activation function
-Output
+. Inputs
+. Weights
+. Bias
+. Weighted sum
+. Activation function
+. Output
 This project does not train a real machine-learning model.
 
 Limitations:
