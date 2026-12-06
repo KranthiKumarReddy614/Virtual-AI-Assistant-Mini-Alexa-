@@ -1,4 +1,4 @@
-# Virtual-AI-Assistant-Mini-Alexa-
+# Virtual-AI-Assistant-Mini-Alexa Project
 This is a beginner AI Project for Beginners in AI and it is a beginner-friendly, text-based Python console assistant and it does not have any graphical interfaces and advanced AI features
 It is built entirely using python and basic AI Ideas implementation and this AI Assistant works totally offline using python standard library.
 It can perform tasks like 
